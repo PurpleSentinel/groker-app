@@ -16,8 +16,8 @@ All endpoints return JSON unless otherwise noted.
 ```json
 {
   "ok": true,
-  "dataDir": "/home/mrsqr/codex/groker-app/data",
-  "jobsFile": "/home/mrsqr/codex/groker-app/data/jobs.json",
+  "dataDir": "groker-app/data",
+  "jobsFile": "groker-app/data/jobs.json",
   "jobsCount": 0
 }
 ```
