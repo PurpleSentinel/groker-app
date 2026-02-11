@@ -1,0 +1,32 @@
+WORD [A-Za-z0-9_]+
+NOTSPACE \S+
+SPACE \s+
+DATA .*?
+GREEDYDATA .*
+QS "(?:\\.|[^"])*"
+INT [+-]?(?:[0-9]+)
+NUMBER [+-]?(?:[0-9]+(?:\.[0-9]+)?)
+BASE10NUM [+-]?(?:[0-9]+(?:\.[0-9]+)?)
+BASE16NUM 0x[0-9A-Fa-f]+
+POSINT [1-9][0-9]*
+IP (?:(?:25[0-5]|2[0-4]\d|[01]?\d\d?)\.){3}(?:25[0-5]|2[0-4]\d|[01]?\d\d?)
+HOSTNAME (?:[0-9A-Za-z](?:[0-9A-Za-z-]{0,62}[0-9A-Za-z])?)(?:\.(?:[0-9A-Za-z](?:[0-9A-Za-z-]{0,62}[0-9A-Za-z])?))*
+IPORHOST (?:(?:(?:25[0-5]|2[0-4]\d|[01]?\d\d?)\.){3}(?:25[0-5]|2[0-4]\d|[01]?\d\d?)|(?:[0-9A-Za-z](?:[0-9A-Za-z-]{0,62}[0-9A-Za-z])?)(?:\.(?:[0-9A-Za-z](?:[0-9A-Za-z-]{0,62}[0-9A-Za-z])?))*)
+UUID [A-Fa-f0-9]{8}-(?:[A-Fa-f0-9]{4}-){3}[A-Fa-f0-9]{12}
+EMAILADDRESS [A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}
+LOGLEVEL TRACE|DEBUG|INFO|WARN|ERROR|FATAL
+TIMESTAMP_ISO8601 \d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?
+HTTPDATE \d{2}\/[A-Za-z]{3}\/\d{4}:\d{2}:\d{2}:\d{2} [+-]\d{4}
+PATH (?:\/[A-Za-z0-9._-]+)+
+URI (?:[A-Za-z][A-Za-z0-9+.-]*):\/\/\S+
+WORDSPACE [A-Za-z0-9_ ]+
+MAC (?:[0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}
+YEAR \d{4}
+MONTHNUM \d{2}
+MONTHDAY \d{2}
+MONTH (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)
+TIME \d{2}:\d{2}:\d{2}(?:\.\d+)?
+URIPROTO [A-Za-z][A-Za-z0-9+.-]*
+URIPATH \/[^?\s]*
+URIQUERY [^#\s]*
+USER [A-Za-z0-9._-]+
