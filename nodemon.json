@@ -1,0 +1,4 @@
+{
+  "watch": ["groker-server"],
+  "ignore": ["data/**", "dist/**"]
+}
