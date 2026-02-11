@@ -48,4 +48,4 @@ PATTERN_NAME REGEX
 
 ## License
 
-Internal use. Add a license if you plan to distribute.
+TBC
