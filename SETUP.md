@@ -85,7 +85,7 @@ PORT=4000 npm start
 Pattern files live in:
 
 ```
-/home/mrsqr/codex/groker-app/patterns
+/groker-app/patterns
 ```
 
 Each file represents a **group** and becomes a **sub‑tab** in the Pattern Library view.
